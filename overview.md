@@ -10,6 +10,12 @@ Website: [flowboards.dev](https://flowboards.dev/) · Code: [GitHub](https://git
 
 *Pick a Feature and its stories light up. Drag a story to a new parent, let a column rule stop a move until the task is there, see tasks, pull requests and owner right on the card. Then a quick look at Flow, Backlog search, Dependencies, Roadmap and Strategy.* **[Try it yourself](https://flowboards.dev/demo/)**
 
+## Why Flowboards exists: a 90-second film
+
+[![Play the film: two colleagues look at a Flowboards board on a large screen](images/film.jpg)](https://flowboards.dev/#film)
+
+*You don't have to wait for the vendor's roadmap: keep the backend, and build your own front end on the same API.* **[Watch it on flowboards.dev](https://flowboards.dev/#film)** (with sound and subtitles; the people and the voice are made with AI, powered by MiniMax H3).
+
 ## Ten things Azure DevOps can't do easily. Flowboards does them now.
 
 1. **"When will it be done?" answered with a date.** A Monte Carlo forecast from your team's real pace: "85% likely by 14 Nov". *Azure DevOps: a velocity line, no date and no likelihood.* [Try it](https://flowboards.dev/demo/#flow)
